@@ -1,0 +1,11 @@
+### запросить продукт по productId
+@productId = 1
+GET http://localhost:8090/api/products/{{productId}}
+
+<> 2025-09-28T231644.200.json
+
+### запросить все продукты по userId
+@userId = 6
+GET http://localhost:8090/api/products/user/{{userId}}
+
+<> 2025-09-28T232307.200.json

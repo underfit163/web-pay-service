@@ -1,0 +1,13 @@
+### Запросить продукты пользователя через PaymentService
+@userId = 1
+GET http://localhost:8090/v1/payments/products/{{userId}}
+Accept: application/json
+
+### Выполнить платеж
+POST http://localhost:8090/v1/payments
+Content-Type: application/json
+
+{
+  "productId": 1,
+  "amount": 100.00
+}

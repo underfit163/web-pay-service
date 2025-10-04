@@ -1,0 +1,5 @@
+services:
+  product-service:
+    url: http://localhost:8080/v1
+server:
+  port: 8090
